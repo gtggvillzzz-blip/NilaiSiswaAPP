@@ -1,0 +1,4 @@
+C:\Users\Aryza Villa\Documents\csharp project\NilaiSiswaAPP\NilaiSiswaAPP\obj\Debug\net9.0\NilaiSiswaAPP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aryza Villa\Documents\csharp project\NilaiSiswaAPP\NilaiSiswaAPP\obj\Debug\net9.0\NilaiSiswaAPP.AssemblyInfoInputs.cache
+C:\Users\Aryza Villa\Documents\csharp project\NilaiSiswaAPP\NilaiSiswaAPP\obj\Debug\net9.0\NilaiSiswaAPP.AssemblyInfo.cs
+C:\Users\Aryza Villa\Documents\csharp project\NilaiSiswaAPP\NilaiSiswaAPP\obj\Debug\net9.0\NilaiSiswaAPP.csproj.CoreCompileInputs.cache
